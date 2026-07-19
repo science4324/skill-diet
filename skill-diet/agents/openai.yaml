@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill Diet"
+  short_description: "审计重复、闲置、付费依赖并给出安全清理建议"
+  default_prompt: "Use $skill-diet to audit my installed Skills and recommend what to keep, watch, or remove."

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+skill-diet-report.*
+*.log
+.DS_Store
+Thumbs.db
+
