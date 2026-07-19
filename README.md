@@ -1,6 +1,6 @@
 # Skill Diet
 
-给本地 AI Skills 做一次体检：找出功能重叠、长期未使用和可能带来付费依赖的 Skills，再给出可解释、可恢复的清理建议。
+一个帮你找出重复、闲置和潜在付费浪费的 AI Skills 清理工具。默认只读，不会自动删除。
 
 > 装了几十个 Skills，但真正用过几个？Skill Diet 是一个专门帮你整理其他 Skills 的 Skill。
 
@@ -112,4 +112,3 @@ skill-diet/
 ## License
 
 MIT
-
